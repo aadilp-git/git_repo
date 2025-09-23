@@ -1,2 +1,2 @@
 # git_repo
-git
+an intro to git
